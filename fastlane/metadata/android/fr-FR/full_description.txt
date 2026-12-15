@@ -1,0 +1,8 @@
+<p>Glou Glou est une toute petite app de suivi de consommation d'eau qui fait une seule chose, et rien de plus.</p>
+<ul>
+<li>Définissez un objectif journalier (de 0,5 L à 6 L).</li>
+<li>Notez ce que vous buvez avec trois boutons énormes : +10 cl, +50 cl, et −10 cl pour corriger une erreur.</li>
+<li>Regardez la bouteille se remplir au fil de la journée.</li>
+<li>Retrouvez les 7 jours précédents d'un coup d'œil, avec les jours où l'objectif a été atteint.</li>
+</ul>
+<p>Pas de compte, pas de pub, pas de pistage, et pas de permission Internet : vos données ne quittent jamais votre téléphone.</p>

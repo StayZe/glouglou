@@ -1,0 +1,9 @@
+<p>Glou Glou is a tiny water intake tracker that does one thing and nothing more.</p>
+<ul>
+<li>Set a daily goal (from 0.5 L to 6 L).</li>
+<li>Log what you drink with three huge buttons: +10 cl, +50 cl and −10 cl to fix a mistake.</li>
+<li>Watch the bottle fill up as the day goes on.</li>
+<li>See the previous 7 days at a glance, with the days you reached your goal highlighted.</li>
+</ul>
+<p>No account, no ads, no tracking, and no internet permission: your data never leaves your phone.</p>
+<p>The interface is in French.</p>

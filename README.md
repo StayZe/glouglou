@@ -18,14 +18,16 @@ npx expo start --web        # aperçu dans le navigateur
 
 ## Compiler l'APK
 
-Nécessite le SDK Android et un JDK.
+Nécessite le SDK Android, un JDK et une clé de signature décrite dans
+`~/.glouglou/signing.env` (voir l'en-tête de `scripts/build-apk.sh`).
 
 ```bash
-npx expo prebuild --platform android
-cd android && ./gradlew assembleRelease
+./scripts/build-apk.sh
 ```
 
-L'APK se trouve dans `android/app/build/outputs/apk/release/`.
+L'APK signée est écrite dans `dist/glouglou-<version>.apk`.
+
+Les icônes de `assets/` sont générées par `python3 scripts/make-icons.py` (Pillow).
 
 ## Licence
 
